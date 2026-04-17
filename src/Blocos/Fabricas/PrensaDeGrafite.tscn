@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://cd7if6pd83uwk"]
+
+[ext_resource type="Script" uid="uid://duo3r1pggcang" path="res://PrensaDeGrafite.gd" id="1_w47kk"]
+[ext_resource type="Texture2D" uid="uid://xkd7m5g8hqr6" path="res://Assets Mindustry/useful shit/basic factory.png" id="2_w47kk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbjyd"]
+size = Vector2(64, 64)
+
+[node name="PrensaDeGrafite" type="Node2D" node_paths=PackedStringArray("ColisãoPropria", "PreviewDoBloco")]
+script = ExtResource("1_w47kk")
+"ColisãoPropria" = NodePath("Colisão")
+PreviewDoBloco = NodePath("BasicFactory")
+metadata/_custom_type_script = "uid://duo3r1pggcang"
+
+[node name="BasicFactory" type="Sprite2D" parent="."]
+texture = ExtResource("2_w47kk")
+
+[node name="Colisão" type="Area2D" parent="."]
+visible = false
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colisão"]
+shape = SubResource("RectangleShape2D_tbjyd")

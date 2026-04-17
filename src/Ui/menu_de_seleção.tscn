@@ -1,0 +1,202 @@
+[gd_scene load_steps=14 format=3 uid="uid://cu7ogtrmpfmhu"]
+
+[ext_resource type="Theme" uid="uid://ce8mq4lt1vc26" path="res://src/Ui/TemaPrincipal.tres" id="1_8vi4m"]
+[ext_resource type="Script" uid="uid://dvtpbrj4b8k1t" path="res://src/Ui/MenuDeSeleção.gd" id="2_71kqe"]
+[ext_resource type="Shader" uid="uid://k1ywyymh670d" path="res://src/Ui/testebordas.gdshader" id="3_l1wwm"]
+[ext_resource type="Texture2D" uid="uid://cchlejx6kllk2" path="res://Assets Mindustry/useful shit/core.png" id="4_ymhuy"]
+[ext_resource type="Texture2D" uid="uid://bb27kwqt8qbna" path="res://Assets Mindustry/useful shit/drill.png" id="5_5r3u2"]
+[ext_resource type="Texture2D" uid="uid://c1yf7a062u0xj" path="res://Assets Mindustry/useful shit/conveyor.png" id="6_lij0o"]
+[ext_resource type="Texture2D" uid="uid://b8a238y60chpa" path="res://Assets Mindustry/useful shit/Turret/duo/duo-preview.png" id="7_wmet0"]
+[ext_resource type="Texture2D" uid="uid://c1vef7v2yjk23" path="res://icon.svg" id="8_7tcul"]
+[ext_resource type="Texture2D" uid="uid://nuo507x5k4ut" path="res://Assets Mindustry/useful shit/Icons/terrain.png" id="9_puo0b"]
+[ext_resource type="Texture2D" uid="uid://cpkcyv6a8segl" path="res://Assets Mindustry/useful shit/Icons/turret.png" id="10_o33xh"]
+[ext_resource type="Texture2D" uid="uid://c87edbrjiqowh" path="res://Assets Mindustry/Captura de tela 2026-01-22 003611.png" id="11_t2wbi"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hfkyt"]
+shader = ExtResource("3_l1wwm")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b7so2"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_right = 3
+border_color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+
+[node name="MenuDeSeleção" type="PanelContainer"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -235.0
+offset_top = -221.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("1_8vi4m")
+script = ExtResource("2_71kqe")
+
+[node name="BoxContainer" type="BoxContainer" parent="."]
+layout_mode = 2
+theme = ExtResource("1_8vi4m")
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BoxContainer"]
+material = SubResource("ShaderMaterial_hfkyt")
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.4
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ItemList" type="ItemList" parent="BoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.8
+theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 0)
+theme_override_colors/font_hovered_color = Color(0.95, 0.95, 0.95, 0)
+theme_override_colors/font_hovered_selected_color = Color(1, 1, 1, 0)
+theme_override_colors/font_selected_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 1
+item_count = 5
+max_columns = 4
+same_column_width = true
+fixed_column_width = 32
+icon_mode = 0
+fixed_icon_size = Vector2i(32, 32)
+item_0/text = "Nucleo"
+item_0/icon = ExtResource("4_ymhuy")
+item_1/text = "Broca"
+item_1/icon = ExtResource("5_5r3u2")
+item_2/text = "Esteira"
+item_2/icon = ExtResource("6_lij0o")
+item_3/text = "Duo"
+item_3/icon = ExtResource("7_wmet0")
+item_4/text = "null"
+item_4/icon = ExtResource("8_7tcul")
+
+[node name="PanelContainer" type="PanelContainer" parent="BoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.12
+theme_override_styles/panel = SubResource("StyleBoxFlat_b7so2")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BoxContainer/VBoxContainer/PanelContainer"]
+texture_filter = 1
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="BoxContainer/VBoxContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("9_puo0b")
+
+[node name="TextureRect2" type="TextureRect" parent="BoxContainer/VBoxContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("9_puo0b")
+
+[node name="TextureRect3" type="TextureRect" parent="BoxContainer/VBoxContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("9_puo0b")
+
+[node name="TextureRect4" type="TextureRect" parent="BoxContainer/VBoxContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("9_puo0b")
+
+[node name="TextureRect5" type="TextureRect" parent="BoxContainer/VBoxContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("9_puo0b")
+
+[node name="MarginContainer" type="MarginContainer" parent="BoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.2
+theme = ExtResource("1_8vi4m")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="BoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="BoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("10_o33xh")
+stretch_mode = 5
+
+[node name="CapturaDeTela20260122003611" type="Sprite2D" parent="BoxContainer/MarginContainer/HBoxContainer"]
+position = Vector2(299, 68)
+texture = ExtResource("11_t2wbi")
+
+[connection signal="item_selected" from="BoxContainer/VBoxContainer/ItemList" to="." method="_on_item_list_item_selected"]

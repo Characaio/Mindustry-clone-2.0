@@ -1,0 +1,69 @@
+[gd_scene load_steps=10 format=3 uid="uid://blcdt4eowt4yw"]
+
+[ext_resource type="Script" uid="uid://dpx42qh1fy6ro" path="res://src/Blocos/Torretas/Duo/Duo.gd" id="1_40n0i"]
+[ext_resource type="Texture2D" uid="uid://ce5h10e31ucpj" path="res://Assets Mindustry/useful shit/Turret/duo/duo.png" id="2_fbk28"]
+[ext_resource type="Texture2D" uid="uid://jrxri6mqoxy1" path="res://Assets Mindustry/useful shit/Turret/duo/duo-barrel-r.png" id="3_f3b7x"]
+[ext_resource type="Texture2D" uid="uid://c8geibbqctwih" path="res://Assets Mindustry/useful shit/Turret/duo/duo-barrel-l.png" id="4_gs5cf"]
+[ext_resource type="Texture2D" uid="uid://481whhwshwhy" path="res://Assets Mindustry/useful shit/Turret/duo/bullet.png" id="5_tasvy"]
+[ext_resource type="Texture2D" uid="uid://b8a238y60chpa" path="res://Assets Mindustry/useful shit/Turret/duo/duo-preview.png" id="6_ybvvc"]
+[ext_resource type="Texture2D" uid="uid://ccjnubwcpjx27" path="res://Assets Mindustry/bases/block-1.png" id="7_7e2il"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mmc5f"]
+radius = 300.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmc5f"]
+size = Vector2(32, 32)
+
+[node name="Duo" type="Node2D" node_paths=PackedStringArray("Corpo", "bala", "areaDeDetecção", "ColisãoPropria", "PreviewDoBloco")]
+texture_filter = 1
+script = ExtResource("1_40n0i")
+Corpo = NodePath("Corpo")
+bala = NodePath("Corpo/Bullet")
+"areaDeDetecção" = NodePath("Area de Detecção")
+"ColisãoPropria" = NodePath("Colisão")
+PreviewDoBloco = NodePath("DuoPreview")
+
+[node name="Corpo" type="Node2D" parent="."]
+rotation = 0.0012629429
+
+[node name="Duo" type="Sprite2D" parent="Corpo"]
+texture = ExtResource("2_fbk28")
+
+[node name="DuoBarrelR" type="Sprite2D" parent="Corpo"]
+rotation = -0.0001393645
+texture = ExtResource("3_f3b7x")
+
+[node name="DuoBarrelL" type="Sprite2D" parent="Corpo"]
+texture = ExtResource("4_gs5cf")
+
+[node name="Bullet" type="Sprite2D" parent="Corpo"]
+visible = false
+z_index = 2
+position = Vector2(0, -7)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_tasvy")
+
+[node name="DuoPreview" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("6_ybvvc")
+
+[node name="Area de Detecção" type="Area2D" parent="."]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area de Detecção"]
+shape = SubResource("CircleShape2D_mmc5f")
+
+[node name="Colisão" type="Area2D" parent="."]
+visible = false
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colisão"]
+shape = SubResource("RectangleShape2D_mmc5f")
+
+[node name="Base" type="Sprite2D" parent="."]
+z_index = -1
+texture = ExtResource("7_7e2il")
+
+[connection signal="body_entered" from="Colisão" to="." method="_on_colisão_body_entered"]
+[connection signal="body_exited" from="Colisão" to="." method="_on_colisão_body_exited"]

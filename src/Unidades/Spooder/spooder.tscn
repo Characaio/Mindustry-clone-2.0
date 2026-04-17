@@ -1,0 +1,762 @@
+[gd_scene load_steps=18 format=3 uid="uid://btyqblpe1ll7b"]
+
+[ext_resource type="Script" uid="uid://bte417ktoua7u" path="res://src/Unidades/Spooder/spooder.gd" id="1_737ck"]
+[ext_resource type="Texture2D" uid="uid://c5wugnhm6w47" path="res://Assets Mindustry/useful shit/Units/Spooder/arkyid.png" id="2_72nx3"]
+[ext_resource type="Texture2D" uid="uid://fa1el254tpla" path="res://Assets Mindustry/useful shit/Units/Spooder/arkyid-cell.png" id="3_iwqq3"]
+[ext_resource type="Texture2D" uid="uid://0323o4k5untc" path="res://Assets Mindustry/useful shit/Units/Spooder/large-purple-mount.png" id="4_l7piu"]
+[ext_resource type="Texture2D" uid="uid://bnox2mrmsxes2" path="res://Assets Mindustry/useful shit/Units/Spooder/spiroct-weapon.png" id="5_65mge"]
+[ext_resource type="Texture2D" uid="uid://s6c5uni0jf1q" path="res://Assets Mindustry/useful shit/Units/Spooder/arkyid-joint-base.png" id="6_dyr7c"]
+[ext_resource type="Texture2D" uid="uid://c1vef7v2yjk23" path="res://icon.svg" id="6_iwqq3"]
+[ext_resource type="Texture2D" uid="uid://dks47b05tmygq" path="res://Assets Mindustry/useful shit/Units/Spooder/arkyid-leg.png" id="7_ouyrf"]
+[ext_resource type="Texture2D" uid="uid://d01uxv1abj6p1" path="res://Assets Mindustry/useful shit/Units/Spooder/arkyid-leg-base.png" id="8_ank2f"]
+[ext_resource type="Texture2D" uid="uid://drudufq0wko1g" path="res://Assets Mindustry/useful shit/Units/Spooder/arkyid-foot.png" id="9_q4qf7"]
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_iwqq3"]
+target_nodepath = NodePath("../Markers/Marker1")
+tip_nodepath = NodePath("Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+ccdik_data_chain_length = 4
+joint_data/0/bone_index = 2
+joint_data/0/bone2d_node = NodePath("Bone2D/Leg1Top/ArkyidJointBaseBone2D")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -69.99999
+joint_data/0/constraint_angle_max = -19.999992
+joint_data/0/constraint_angle_invert = false
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 3
+joint_data/1/bone2d_node = NodePath("Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -9.999996
+joint_data/1/constraint_angle_max = 69.99999
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+joint_data/2/bone_index = 4
+joint_data/2/bone2d_node = NodePath("Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D")
+joint_data/2/rotate_from_joint = false
+joint_data/2/enable_constraint = true
+joint_data/2/constraint_angle_min = -24.999996
+joint_data/2/constraint_angle_max = 69.99999
+joint_data/2/constraint_angle_invert = true
+joint_data/2/constraint_in_localspace = true
+joint_data/2/editor_draw_gizmo = true
+joint_data/3/bone_index = 5
+joint_data/3/bone2d_node = NodePath("Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+joint_data/3/rotate_from_joint = true
+joint_data/3/enable_constraint = true
+joint_data/3/constraint_angle_min = 0.0
+joint_data/3/constraint_angle_max = 0.0
+joint_data/3/constraint_angle_invert = false
+joint_data/3/constraint_in_localspace = true
+joint_data/3/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_72nx3"]
+target_nodepath = NodePath("../Markers/Marker2")
+tip_nodepath = NodePath("Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+ccdik_data_chain_length = 4
+joint_data/0/bone_index = 7
+joint_data/0/bone2d_node = NodePath("Bone2D/Leg1Top2/ArkyidJointBaseBone2D")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -69.99999
+joint_data/0/constraint_angle_max = -19.999992
+joint_data/0/constraint_angle_invert = false
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 8
+joint_data/1/bone2d_node = NodePath("Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -9.999996
+joint_data/1/constraint_angle_max = 69.99999
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+joint_data/2/bone_index = 9
+joint_data/2/bone2d_node = NodePath("Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D")
+joint_data/2/rotate_from_joint = false
+joint_data/2/enable_constraint = true
+joint_data/2/constraint_angle_min = -24.999996
+joint_data/2/constraint_angle_max = 69.99999
+joint_data/2/constraint_angle_invert = true
+joint_data/2/constraint_in_localspace = true
+joint_data/2/editor_draw_gizmo = true
+joint_data/3/bone_index = 10
+joint_data/3/bone2d_node = NodePath("Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+joint_data/3/rotate_from_joint = true
+joint_data/3/enable_constraint = true
+joint_data/3/constraint_angle_min = 0.0
+joint_data/3/constraint_angle_max = 0.0
+joint_data/3/constraint_angle_invert = false
+joint_data/3/constraint_in_localspace = true
+joint_data/3/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_l7piu"]
+target_nodepath = NodePath("../Markers/Marker3")
+tip_nodepath = NodePath("Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+ccdik_data_chain_length = 4
+joint_data/0/bone_index = 12
+joint_data/0/bone2d_node = NodePath("Bone2D/Leg1Top3/ArkyidJointBaseBone2D")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -69.99999
+joint_data/0/constraint_angle_max = -19.999992
+joint_data/0/constraint_angle_invert = false
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 13
+joint_data/1/bone2d_node = NodePath("Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -9.999996
+joint_data/1/constraint_angle_max = 69.99999
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+joint_data/2/bone_index = 14
+joint_data/2/bone2d_node = NodePath("Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D")
+joint_data/2/rotate_from_joint = false
+joint_data/2/enable_constraint = true
+joint_data/2/constraint_angle_min = -24.999996
+joint_data/2/constraint_angle_max = 69.99999
+joint_data/2/constraint_angle_invert = true
+joint_data/2/constraint_in_localspace = true
+joint_data/2/editor_draw_gizmo = true
+joint_data/3/bone_index = 15
+joint_data/3/bone2d_node = NodePath("Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+joint_data/3/rotate_from_joint = true
+joint_data/3/enable_constraint = true
+joint_data/3/constraint_angle_min = 0.0
+joint_data/3/constraint_angle_max = 0.0
+joint_data/3/constraint_angle_invert = false
+joint_data/3/constraint_in_localspace = true
+joint_data/3/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_65mge"]
+target_nodepath = NodePath("../Markers/Marker4")
+tip_nodepath = NodePath("Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+ccdik_data_chain_length = 4
+joint_data/0/bone_index = 17
+joint_data/0/bone2d_node = NodePath("Bone2D/Leg1Top4/ArkyidJointBaseBone2D")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -69.99999
+joint_data/0/constraint_angle_max = -19.999992
+joint_data/0/constraint_angle_invert = false
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 18
+joint_data/1/bone2d_node = NodePath("Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -9.999996
+joint_data/1/constraint_angle_max = 69.99999
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+joint_data/2/bone_index = 19
+joint_data/2/bone2d_node = NodePath("Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D")
+joint_data/2/rotate_from_joint = false
+joint_data/2/enable_constraint = true
+joint_data/2/constraint_angle_min = -24.999996
+joint_data/2/constraint_angle_max = 69.99999
+joint_data/2/constraint_angle_invert = true
+joint_data/2/constraint_in_localspace = true
+joint_data/2/editor_draw_gizmo = true
+joint_data/3/bone_index = 20
+joint_data/3/bone2d_node = NodePath("Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+joint_data/3/rotate_from_joint = true
+joint_data/3/enable_constraint = true
+joint_data/3/constraint_angle_min = 0.0
+joint_data/3/constraint_angle_max = 0.0
+joint_data/3/constraint_angle_invert = false
+joint_data/3/constraint_in_localspace = true
+joint_data/3/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_dyr7c"]
+target_nodepath = NodePath("../Markers/Marker5")
+tip_nodepath = NodePath("Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+ccdik_data_chain_length = 4
+joint_data/0/bone_index = 22
+joint_data/0/bone2d_node = NodePath("Bone2D/Leg1Top5/ArkyidJointBaseBone2D")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -69.99999
+joint_data/0/constraint_angle_max = -19.999992
+joint_data/0/constraint_angle_invert = false
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 23
+joint_data/1/bone2d_node = NodePath("Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -9.999996
+joint_data/1/constraint_angle_max = 69.99999
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+joint_data/2/bone_index = 24
+joint_data/2/bone2d_node = NodePath("Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D")
+joint_data/2/rotate_from_joint = false
+joint_data/2/enable_constraint = true
+joint_data/2/constraint_angle_min = -24.999996
+joint_data/2/constraint_angle_max = 69.99999
+joint_data/2/constraint_angle_invert = true
+joint_data/2/constraint_in_localspace = true
+joint_data/2/editor_draw_gizmo = true
+joint_data/3/bone_index = 25
+joint_data/3/bone2d_node = NodePath("Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+joint_data/3/rotate_from_joint = true
+joint_data/3/enable_constraint = true
+joint_data/3/constraint_angle_min = 0.0
+joint_data/3/constraint_angle_max = 0.0
+joint_data/3/constraint_angle_invert = false
+joint_data/3/constraint_in_localspace = true
+joint_data/3/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_ouyrf"]
+target_nodepath = NodePath("../Markers/Marker6")
+tip_nodepath = NodePath("Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+ccdik_data_chain_length = 4
+joint_data/0/bone_index = 27
+joint_data/0/bone2d_node = NodePath("Bone2D/Leg1Top6/ArkyidJointBaseBone2D")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -69.99999
+joint_data/0/constraint_angle_max = -19.999992
+joint_data/0/constraint_angle_invert = false
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = true
+joint_data/1/bone_index = 28
+joint_data/1/bone2d_node = NodePath("Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -9.999996
+joint_data/1/constraint_angle_max = 69.99999
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = true
+joint_data/2/bone_index = 29
+joint_data/2/bone2d_node = NodePath("Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D")
+joint_data/2/rotate_from_joint = false
+joint_data/2/enable_constraint = true
+joint_data/2/constraint_angle_min = -24.999996
+joint_data/2/constraint_angle_max = 69.99999
+joint_data/2/constraint_angle_invert = true
+joint_data/2/constraint_in_localspace = true
+joint_data/2/editor_draw_gizmo = true
+joint_data/3/bone_index = 30
+joint_data/3/bone2d_node = NodePath("Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip")
+joint_data/3/rotate_from_joint = true
+joint_data/3/enable_constraint = true
+joint_data/3/constraint_angle_min = 0.0
+joint_data/3/constraint_angle_max = 0.0
+joint_data/3/constraint_angle_invert = false
+joint_data/3/constraint_in_localspace = true
+joint_data/3/editor_draw_gizmo = true
+
+[sub_resource type="SkeletonModificationStack2D" id="SkeletonModificationStack2D_iwqq3"]
+enabled = true
+strength = 0.5
+modification_count = 6
+modifications/0 = SubResource("SkeletonModification2DCCDIK_iwqq3")
+modifications/1 = SubResource("SkeletonModification2DCCDIK_72nx3")
+modifications/2 = SubResource("SkeletonModification2DCCDIK_l7piu")
+modifications/3 = SubResource("SkeletonModification2DCCDIK_65mge")
+modifications/4 = SubResource("SkeletonModification2DCCDIK_dyr7c")
+modifications/5 = SubResource("SkeletonModification2DCCDIK_ouyrf")
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+z_index = 3
+texture_filter = 1
+script = ExtResource("1_737ck")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+[node name="Corpo" type="Node2D" parent="."]
+
+[node name="Arkyid" type="Sprite2D" parent="Corpo"]
+texture = ExtResource("2_72nx3")
+
+[node name="ArkyidCell" type="Sprite2D" parent="Corpo"]
+texture = ExtResource("3_iwqq3")
+
+[node name="Weapons" type="Node2D" parent="Corpo"]
+modulate = Color(0, 0.47382218, 0.47478873, 1)
+z_index = 2
+
+[node name="Cannons" type="Node2D" parent="Corpo/Weapons"]
+modulate = Color(1, 0.23137255, 1, 1)
+z_index = 1
+
+[node name="LargePurpleMount" type="Sprite2D" parent="Corpo/Weapons/Cannons"]
+position = Vector2(-34, 16)
+texture = ExtResource("4_l7piu")
+flip_h = true
+
+[node name="LargePurpleMount2" type="Sprite2D" parent="Corpo/Weapons/Cannons"]
+position = Vector2(34, 16)
+texture = ExtResource("4_l7piu")
+
+[node name="Small Guns" type="Node2D" parent="Corpo/Weapons"]
+
+[node name="SpiroctWeapon" type="Sprite2D" parent="Corpo/Weapons/Small Guns"]
+position = Vector2(-57, -16)
+texture = ExtResource("5_65mge")
+
+[node name="SpiroctWeapon2" type="Sprite2D" parent="Corpo/Weapons/Small Guns"]
+position = Vector2(-16, -38)
+texture = ExtResource("5_65mge")
+
+[node name="SpiroctWeapon3" type="Sprite2D" parent="Corpo/Weapons/Small Guns"]
+position = Vector2(-37, -31)
+texture = ExtResource("5_65mge")
+
+[node name="SpiroctWeapon4" type="Sprite2D" parent="Corpo/Weapons/Small Guns"]
+position = Vector2(55, -14)
+texture = ExtResource("5_65mge")
+flip_h = true
+
+[node name="SpiroctWeapon5" type="Sprite2D" parent="Corpo/Weapons/Small Guns"]
+position = Vector2(16, -38)
+texture = ExtResource("5_65mge")
+flip_h = true
+
+[node name="SpiroctWeapon6" type="Sprite2D" parent="Corpo/Weapons/Small Guns"]
+position = Vector2(37, -31)
+texture = ExtResource("5_65mge")
+flip_h = true
+
+[node name="Legs" type="Node2D" parent="."]
+modulate = Color(0.3882353, 0.99607843, 0.3882353, 1)
+
+[node name="Markers" type="Node2D" parent="."]
+z_index = 4
+
+[node name="Marker1" type="Marker2D" parent="Markers"]
+position = Vector2(201, -124)
+scale = Vector2(0.99992824, 0.99992824)
+gizmo_extents = 64.9
+
+[node name="Icon" type="Sprite2D" parent="Markers/Marker1"]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_iwqq3")
+
+[node name="Marker2" type="Marker2D" parent="Markers"]
+position = Vector2(224, 35)
+scale = Vector2(0.99992824, 0.99992824)
+gizmo_extents = 64.9
+
+[node name="Icon2" type="Sprite2D" parent="Markers/Marker2"]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_iwqq3")
+
+[node name="Marker3" type="Marker2D" parent="Markers"]
+position = Vector2(154, 165)
+scale = Vector2(0.99992824, 0.99992824)
+gizmo_extents = 64.9
+
+[node name="Icon3" type="Sprite2D" parent="Markers/Marker3"]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_iwqq3")
+
+[node name="Marker4" type="Marker2D" parent="Markers"]
+position = Vector2(-247, -163)
+rotation = 0.25412393
+scale = Vector2(0.99992824, 0.99992824)
+gizmo_extents = 64.9
+
+[node name="Icon4" type="Sprite2D" parent="Markers/Marker4"]
+rotation = -0.25412396
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_iwqq3")
+
+[node name="Marker5" type="Marker2D" parent="Markers"]
+position = Vector2(-281, 5)
+scale = Vector2(0.99992824, 0.99992824)
+gizmo_extents = 64.9
+
+[node name="Icon5" type="Sprite2D" parent="Markers/Marker5"]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_iwqq3")
+
+[node name="Marker6" type="Marker2D" parent="Markers"]
+position = Vector2(-217, 169)
+scale = Vector2(0.99992824, 0.99992824)
+gizmo_extents = 64.9
+
+[node name="Icon6" type="Sprite2D" parent="Markers/Marker6"]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_iwqq3")
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+modification_stack = SubResource("SkeletonModificationStack2D_iwqq3")
+
+[node name="Bone2D" type="Bone2D" parent="Skeleton2D"]
+modulate = Color(0.3882353, 0.99607843, 0.3882353, 1)
+z_index = -1
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+
+[node name="Leg1Top" type="Bone2D" parent="Skeleton2D/Bone2D"]
+position = Vector2(23.999992, -33)
+rotation = -0.7853982
+scale = Vector2(0.99999297, 0.99999297)
+rest = Transform2D(0.7071018, -0.7071018, 0.7071018, 0.7071018, 23.999992, -33)
+
+[node name="ArkyidJointBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top"]
+position = Vector2(27.00004, 1.0000019)
+rotation = -0.3833781
+scale = Vector2(1.0000521, 1.0000521)
+rest = Transform2D(0.92745495, -0.37407506, 0.37407506, 0.92745495, 27.00004, 1.0000019)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+texture = ExtResource("6_dyr7c")
+
+[node name="ArkyidLegBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D"]
+position = Vector2(-2.9580822, 3.242569)
+rotation = 0.022330333
+scale = Vector2(0.99997807, 0.99997807)
+rest = Transform2D(0.999729, 0.02232799, -0.02232799, 0.999729, -2.9580822, 3.242569)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLeg" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(26.327993, -3.2229931)
+texture = ExtResource("7_ouyrf")
+
+[node name="ArkyidLegBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+position = Vector2(49.495968, -1.4141703)
+rotation = 0.9277619
+scale = Vector2(0.99997294, 0.99997294)
+rest = Transform2D(0.5996104, 0.8002583, -0.8002583, 0.5996104, 49.495968, -1.4141703)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(4.817734, -2.4061203)
+texture = ExtResource("8_ank2f")
+
+[node name="FeetTip" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+position = Vector2(51.0001, -6.67572e-05)
+scale = Vector2(0.9999937, 0.9999937)
+rest = Transform2D(0.9999937, 0, 0, 0.9999937, 51.0001, -6.67572e-05)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidFoot" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(9.977807, -2.828418)
+rotation = -0.033323016
+texture = ExtResource("9_q4qf7")
+
+[node name="Leg1Top2" type="Bone2D" parent="Skeleton2D/Bone2D"]
+position = Vector2(34, 7.9999924)
+scale = Vector2(0.99999315, 0.99999315)
+rest = Transform2D(0.99999315, 0, 0, 0.99999315, 34, 7.9999924)
+
+[node name="ArkyidJointBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top2"]
+position = Vector2(27.00003, 1.0000076)
+rotation = -0.36337528
+scale = Vector2(0.99999917, 0.99999917)
+rest = Transform2D(0.9347017, -0.35543084, 0.35543084, 0.9347017, 27.00003, 1.0000076)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+texture = ExtResource("6_dyr7c")
+
+[node name="ArkyidLegBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D"]
+position = Vector2(-2.9579868, 3.2425776)
+rotation = 0.68284243
+scale = Vector2(0.99998415, 0.99998415)
+rest = Transform2D(0.77576995, 0.6309907, -0.6309907, 0.77576995, -2.9579868, 3.2425776)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLeg" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(26.327993, -3.2229931)
+texture = ExtResource("7_ouyrf")
+
+[node name="ArkyidLegBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+position = Vector2(49.496445, -1.4141698)
+rotation = -0.3473035
+scale = Vector2(0.9999918, 0.9999918)
+rest = Transform2D(0.9402864, -0.3403608, 0.3403608, 0.9402864, 49.496445, -1.4141698)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(4.817734, -2.4061203)
+texture = ExtResource("8_ank2f")
+
+[node name="FeetTip" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+position = Vector2(51.000694, -9.6321106e-05)
+scale = Vector2(0.9999958, 0.9999958)
+rest = Transform2D(0.9999958, 0, 0, 0.9999958, 51.000694, -9.6321106e-05)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidFoot" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top2/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(9.977807, -2.828418)
+rotation = -0.033323016
+texture = ExtResource("9_q4qf7")
+
+[node name="Leg1Top3" type="Bone2D" parent="Skeleton2D/Bone2D"]
+position = Vector2(28, 32.999992)
+rotation = 0.7853982
+scale = Vector2(0.99999297, 0.99999297)
+rest = Transform2D(0.7071018, 0.7071018, -0.7071018, 0.7071018, 28, 32.999992)
+
+[node name="ArkyidJointBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top3"]
+position = Vector2(27.000038, 1.0000076)
+rotation = -0.3490657
+scale = Vector2(1.0000212, 1.0000212)
+rest = Transform2D(0.93971264, -0.34202725, 0.34202725, 0.93971264, 27.000038, 1.0000076)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+texture = ExtResource("6_dyr7c")
+
+[node name="ArkyidLegBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D"]
+position = Vector2(-2.9580307, 3.242546)
+rotation = 0.3751402
+scale = Vector2(0.99998325, 0.99998325)
+rest = Transform2D(0.93044066, 0.36639684, -0.36639684, 0.93044066, -2.9580307, 3.242546)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLeg" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(26.327993, -3.2229931)
+texture = ExtResource("7_ouyrf")
+
+[node name="ArkyidLegBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+position = Vector2(49.496258, -1.4141531)
+rotation = -0.3516973
+scale = Vector2(0.9999917, 0.9999917)
+rest = Transform2D(0.9387816, -0.34448886, 0.34448886, 0.9387816, 49.496258, -1.4141531)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(4.817734, -2.4061203)
+texture = ExtResource("8_ank2f")
+
+[node name="FeetTip" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+position = Vector2(50.99998, -0.00014305115)
+scale = Vector2(0.9999987, 0.9999987)
+rest = Transform2D(0.9999987, 0, 0, 0.9999987, 50.99998, -0.00014305115)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidFoot" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top3/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(9.977807, -2.828418)
+rotation = -0.033323016
+texture = ExtResource("9_q4qf7")
+
+[node name="Leg1Top4" type="Bone2D" parent="Skeleton2D/Bone2D"]
+position = Vector2(-42.999992, -31.000004)
+rotation = -2.3561945
+scale = Vector2(0.99999297, 0.99999297)
+rest = Transform2D(-0.7071018, -0.7071018, 0.7071018, -0.7071018, -42.999992, -31.000004)
+
+[node name="ArkyidJointBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top4"]
+position = Vector2(27.00003, 1.0000057)
+rotation = -0.41574356
+scale = Vector2(1.0000231, 1.0000231)
+rest = Transform2D(0.9148374, -0.40387967, 0.40387967, 0.9148374, 27.00003, 1.0000057)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+texture = ExtResource("6_dyr7c")
+
+[node name="ArkyidLegBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D"]
+position = Vector2(-2.9579468, 3.2425394)
+rotation = 0.38427764
+scale = Vector2(0.99998283, 0.99998283)
+rest = Transform2D(0.9270536, 0.37488312, -0.37488312, 0.9270536, -2.9579468, 3.2425394)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLeg" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(26.327993, -3.2229931)
+texture = ExtResource("7_ouyrf")
+
+[node name="ArkyidLegBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+position = Vector2(49.49629, -1.414156)
+rotation = -0.33161932
+scale = Vector2(0.9999942, 0.9999942)
+rest = Transform2D(0.9455111, -0.32557273, 0.32557273, 0.9455111, 49.49629, -1.414156)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(4.817734, -2.4061203)
+texture = ExtResource("8_ank2f")
+
+[node name="FeetTip" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+position = Vector2(51.0002, 3.8146973e-06)
+scale = Vector2(1.0000005, 1.0000005)
+rest = Transform2D(1.0000005, 0, 0, 1.0000005, 51.0002, 3.8146973e-06)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidFoot" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top4/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(9.977807, -2.828418)
+rotation = -0.033323016
+texture = ExtResource("9_q4qf7")
+
+[node name="Leg1Top5" type="Bone2D" parent="Skeleton2D/Bone2D"]
+position = Vector2(-56.999992, 3.9999924)
+rotation = -3.1415925
+scale = Vector2(0.9999931, 0.9999931)
+rest = Transform2D(-0.9999931, -1.5099477e-07, 1.5099477e-07, -0.9999931, -56.999992, 3.9999924)
+
+[node name="ArkyidJointBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top5"]
+position = Vector2(27.000034, 0.99942756)
+rotation = -0.35655606
+scale = Vector2(0.99999857, 0.99999857)
+rest = Transform2D(0.9371033, -0.34904853, 0.34904853, 0.9371033, 27.000034, 0.99942756)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+texture = ExtResource("6_dyr7c")
+
+[node name="ArkyidLegBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D"]
+position = Vector2(-2.9574242, 3.24269)
+rotation = -0.13806176
+scale = Vector2(0.9999887, 0.9999887)
+rest = Transform2D(0.9904734, -0.13762206, 0.13762206, 0.9904734, -2.9574242, 3.24269)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLeg" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(26.327993, -3.2229931)
+texture = ExtResource("7_ouyrf")
+
+[node name="ArkyidLegBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+position = Vector2(49.498444, -1.4142361)
+rotation = 0.9068912
+scale = Vector2(0.9999953, 0.9999953)
+rest = Transform2D(0.61619425, 0.78758824, -0.78758824, 0.61619425, 49.498444, -1.4142361)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(4.817734, -2.4061203)
+texture = ExtResource("8_ank2f")
+
+[node name="FeetTip" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+position = Vector2(51.00253, 0.00015258789)
+scale = Vector2(1.0000205, 1.0000205)
+rest = Transform2D(1.0000205, 0, 0, 1.0000205, 51.00253, 0.00015258789)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidFoot" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top5/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(9.977807, -2.828418)
+rotation = -0.033323016
+texture = ExtResource("9_q4qf7")
+
+[node name="Leg1Top6" type="Bone2D" parent="Skeleton2D/Bone2D"]
+position = Vector2(-50.999992, 30.999992)
+rotation = 2.0071287
+scale = Vector2(0.999993, 0.999993)
+rest = Transform2D(-0.42261538, 0.90630144, -0.90630144, -0.42261538, -50.999992, 30.999992)
+
+[node name="ArkyidJointBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top6"]
+position = Vector2(27.000023, 1.0000114)
+rotation = -0.3490657
+scale = Vector2(1.0000017, 1.0000017)
+rest = Transform2D(0.9396942, -0.34202057, 0.34202057, 0.9396942, 27.000023, 1.0000114)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+texture = ExtResource("6_dyr7c")
+
+[node name="ArkyidLegBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D"]
+position = Vector2(-2.9579773, 3.2429676)
+rotation = 0.099321604
+scale = Vector2(0.9999734, 0.9999734)
+rest = Transform2D(0.9950454, 0.09915577, -0.09915577, 0.9950454, -2.9579773, 3.2429676)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLeg" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(26.327993, -3.2229931)
+texture = ExtResource("7_ouyrf")
+
+[node name="ArkyidLegBaseBone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D"]
+position = Vector2(49.497124, -1.414278)
+rotation = 0.91249573
+scale = Vector2(0.99998564, 0.99998564)
+rest = Transform2D(0.6117646, 0.7910217, -0.7910217, 0.6117646, 49.497124, -1.414278)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(4.817734, -2.4061203)
+texture = ExtResource("8_ank2f")
+
+[node name="FeetTip" type="Bone2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D"]
+position = Vector2(51.000183, -5.9127808e-05)
+scale = Vector2(1.0000002, 1.0000002)
+rest = Transform2D(1.0000002, 0, 0, 1.0000002, 51.000183, -5.9127808e-05)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArkyidFoot" type="Sprite2D" parent="Skeleton2D/Bone2D/Leg1Top6/ArkyidJointBaseBone2D/ArkyidLegBone2D/ArkyidLegBaseBone2D/FeetTip"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(9.977807, -2.828418)
+rotation = -0.033323016
+texture = ExtResource("9_q4qf7")
+
+[node name="My Best Leg" type="Node2D" parent="."]
+visible = false
+position = Vector2(-151, 253)
+rotation = -0.5235988
+
+[node name="ArkyidJointBase" type="Sprite2D" parent="My Best Leg"]
+modulate = Color(0.74978, 0.74978, 0.74977994, 1)
+position = Vector2(34, -2)
+texture = ExtResource("6_dyr7c")
+
+[node name="Node2D" type="Node2D" parent="My Best Leg/ArkyidJointBase"]
+rotation = -0.5757435
+scale = Vector2(0.9999999, 0.9999999)
+
+[node name="ArkyidLeg" type="Sprite2D" parent="My Best Leg/ArkyidJointBase/Node2D"]
+modulate = Color(0.73612213, 0.5735888, 0.926817, 1)
+position = Vector2(40, 0)
+texture = ExtResource("7_ouyrf")
+
+[node name="Node2D2" type="Node2D" parent="My Best Leg/ArkyidJointBase/Node2D"]
+position = Vector2(54, -1)
+rotation = -0.65780526
+
+[node name="ArkyidLegBase" type="Sprite2D" parent="My Best Leg/ArkyidJointBase/Node2D/Node2D2"]
+modulate = Color(0.4326237, 0.43262374, 0.4326237, 1)
+z_index = 1
+position = Vector2(9, 1)
+texture = ExtResource("8_ank2f")
+
+[node name="Node2D3" type="Node2D" parent="My Best Leg/ArkyidJointBase/Node2D/Node2D2"]
+position = Vector2(52.23176, 0.98563576)
+rotation = 0.005120262
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="ArkyidFoot" type="Sprite2D" parent="My Best Leg/ArkyidJointBase/Node2D/Node2D2/Node2D3"]
+modulate = Color(0.80774254, 0.8061425, 1.540184e-06, 1)
+position = Vector2(15.781242, -0.97546005)
+texture = ExtResource("9_q4qf7")

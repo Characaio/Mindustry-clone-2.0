@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://bfr13mm45shqc"]
+
+[ext_resource type="Script" uid="uid://cfimxsdpxeljg" path="res://src/planeta.gd" id="1_actdt"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_a5w8f"]
+radius = 1.0
+height = 2.0
+
+[node name="Node3D" type="Node3D" node_paths=PackedStringArray("camera")]
+top_level = true
+script = ExtResource("1_actdt")
+camera = NodePath("Camera3D")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.74004316, 0.19756866, -0.6428865, 0.0029559114, 0.95491594, 0.2968625, 0.67255306, -0.22159134, 0.70609474, -1.0333791, 1.2619466, 1.1767043)
+current = true
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 1)
+shadow_enabled = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55124915, 0, 0)
+mesh = SubResource("SphereMesh_a5w8f")

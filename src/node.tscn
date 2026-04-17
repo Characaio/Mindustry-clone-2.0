@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://bdvuwf0fvy7on"]
+
+[ext_resource type="PackedScene" uid="uid://bxs4ced2phtwb" path="res://src/manager_de_mapa.tscn" id="1_cfmok"]
+[ext_resource type="PackedScene" uid="uid://cdt01pevdafta" path="res://src/Unidades/Player/player.tscn" id="6_66l0v"]
+[ext_resource type="PackedScene" uid="uid://beacv3gttw0v0" path="res://src/Ui/Hud.tscn" id="7_t4w0u"]
+[ext_resource type="Script" uid="uid://dm4ylc1r70j4u" path="res://src/Tiro/manager_de_projeteis.gd" id="8_gie2b"]
+
+[node name="Node" type="Node"]
+
+[node name="ManagerDeMapa" parent="." instance=ExtResource("1_cfmok")]
+
+[node name="Player" parent="." instance=ExtResource("6_66l0v")]
+unique_name_in_owner = true
+
+[node name="Control" parent="." instance=ExtResource("7_t4w0u")]
+unique_name_in_owner = true
+
+[node name="Manager De Projeteis" type="Node2D" parent="."]
+z_index = 4
+script = ExtResource("8_gie2b")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+visible = false
+color = Color(0.10872077, 0.10872077, 0.10872076, 1)

@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3 uid="uid://bfjyncthdjhy3"]
+
+[ext_resource type="Script" uid="uid://b4x02wx4mphel" path="res://BlockBuild.gd" id="1_npo48"]
+[ext_resource type="Shader" uid="uid://bjsbj2pdpwxik" path="res://BuildBlockShader.gdshader" id="4_ey2de"]
+[ext_resource type="Texture2D" uid="uid://cchlejx6kllk2" path="res://Assets Mindustry/useful shit/core.png" id="5_ag13m"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c0x3f"]
+shader = ExtResource("4_ey2de")
+shader_parameter/CorDoTime = Color(0.95, 0.3325, 0.3325, 1)
+
+[node name="BlockBuild" type="Node2D"]
+script = ExtResource("1_npo48")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_c0x3f")
+instance_shader_parameters/progresso = 0.278000013205
+texture = ExtResource("5_ag13m")

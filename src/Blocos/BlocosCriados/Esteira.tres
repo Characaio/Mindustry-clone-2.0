@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DefiniçãoDeBloco" load_steps=3 format=3 uid="uid://d36pb1uf6vyp0"]
+
+[ext_resource type="PackedScene" uid="uid://b6m66kvjf8vgu" path="res://src/Blocos/Esteiras/Esteira Basica/Esteira Basica.tscn" id="1_856wy"]
+[ext_resource type="Script" uid="uid://3j0g2tlcynsr" path="res://src/Blocos/DefiniçãoDeBloco.gd" id="1_gg3nu"]
+
+[resource]
+script = ExtResource("1_gg3nu")
+Nome = "Esteira"
+Cena = ExtResource("1_856wy")
+metadata/_custom_type_script = "uid://3j0g2tlcynsr"

@@ -1,0 +1,131 @@
+[gd_scene load_steps=24 format=3 uid="uid://b6m66kvjf8vgu"]
+
+[ext_resource type="Script" uid="uid://bigilcsxqy5hh" path="res://BasicConveyor.gd" id="1_dvkyg"]
+[ext_resource type="Texture2D" uid="uid://cguwvh5v3cviu" path="res://Assets Mindustry/useful shit/conveyor.png" id="2_cmclu"]
+[ext_resource type="Texture2D" uid="uid://dcg6nix21cij6" path="res://Assets Mindustry/useful shit/conveyors/conveyor-0-0.png" id="3_dv0eb"]
+[ext_resource type="Texture2D" uid="uid://bngu65fhgxm0" path="res://Assets Mindustry/useful shit/conveyors/conveyor-0-1.png" id="4_uj8l0"]
+[ext_resource type="Texture2D" uid="uid://buwmcv2eivl5e" path="res://Assets Mindustry/useful shit/conveyors/conveyor-0-2.png" id="5_6da41"]
+[ext_resource type="Texture2D" uid="uid://b2pylayyx606v" path="res://Assets Mindustry/useful shit/conveyors/conveyor-0-3.png" id="6_kie47"]
+[ext_resource type="Texture2D" uid="uid://c18anv3a3wr1y" path="res://Assets Mindustry/useful shit/conveyors/conveyor-1-0.png" id="7_vi5vf"]
+[ext_resource type="Texture2D" uid="uid://c53b7lrahljmf" path="res://Assets Mindustry/useful shit/conveyors/conveyor-1-1.png" id="8_ofq6v"]
+[ext_resource type="Texture2D" uid="uid://dt5gecan8xgh3" path="res://Assets Mindustry/useful shit/conveyors/conveyor-1-2.png" id="9_y5neo"]
+[ext_resource type="Texture2D" uid="uid://dk8cdba8yg05b" path="res://Assets Mindustry/useful shit/conveyors/conveyor-1-3.png" id="10_pe5fy"]
+[ext_resource type="Texture2D" uid="uid://ddrwjs2tvl117" path="res://Assets Mindustry/useful shit/conveyors/conveyor-2-0.png" id="11_gbkcq"]
+[ext_resource type="Texture2D" uid="uid://cyck0gvwyc57p" path="res://Assets Mindustry/useful shit/conveyors/conveyor-2-1.png" id="12_rqbfu"]
+[ext_resource type="Texture2D" uid="uid://bxrifm7oebp4e" path="res://Assets Mindustry/useful shit/conveyors/conveyor-2-2.png" id="13_sh5kc"]
+[ext_resource type="Texture2D" uid="uid://chkwrv2y6hfd7" path="res://Assets Mindustry/useful shit/conveyors/conveyor-2-3.png" id="14_v0g6a"]
+[ext_resource type="Texture2D" uid="uid://whsofytdi7q4" path="res://Assets Mindustry/useful shit/conveyors/conveyor-3-0.png" id="15_327sd"]
+[ext_resource type="Texture2D" uid="uid://bn4fbjcric3ij" path="res://Assets Mindustry/useful shit/conveyors/conveyor-3-1.png" id="16_a1mqd"]
+[ext_resource type="Texture2D" uid="uid://cgboylq1f8d7r" path="res://Assets Mindustry/useful shit/conveyors/conveyor-3-2.png" id="17_a6te8"]
+[ext_resource type="Texture2D" uid="uid://bsskce0kk1ydq" path="res://Assets Mindustry/useful shit/conveyors/conveyor-3-3.png" id="18_t00yr"]
+[ext_resource type="Texture2D" uid="uid://bkhd8xu6fywjp" path="res://Assets Mindustry/useful shit/conveyors/conveyor-4-0.png" id="19_xcbbe"]
+[ext_resource type="Texture2D" uid="uid://cflhia4s8g8nc" path="res://Assets Mindustry/useful shit/conveyors/conveyor-4-1.png" id="20_5cbuh"]
+[ext_resource type="Texture2D" uid="uid://ydf7rksr7p1v" path="res://Assets Mindustry/useful shit/conveyors/conveyor-4-2.png" id="21_xcyh0"]
+[ext_resource type="Texture2D" uid="uid://qfbbmyytaqr3" path="res://Assets Mindustry/useful shit/conveyors/conveyor-4-3.png" id="22_p1p8v"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1w8dt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_dv0eb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_uj8l0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6da41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kie47")
+}],
+"loop": true,
+"name": &"anim1_1",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_vi5vf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ofq6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_y5neo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_pe5fy")
+}],
+"loop": true,
+"name": &"anim1_2",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_gbkcq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rqbfu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_sh5kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_v0g6a")
+}],
+"loop": true,
+"name": &"anim1_3",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_xcbbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_5cbuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_xcyh0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_p1p8v")
+}],
+"loop": true,
+"name": &"anim1_4",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_327sd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_a1mqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_a6te8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_t00yr")
+}],
+"loop": true,
+"name": &"anim1_5",
+"speed": 10.0
+}]
+
+[node name="BasicConveyor" type="Node2D" node_paths=PackedStringArray("ConveyorPreview", "Conveyor")]
+script = ExtResource("1_dvkyg")
+ConveyorPreview = NodePath("Conveyor")
+Conveyor = NodePath("Sprites")
+fodao = null
+metadata/_custom_type_script = "uid://bigilcsxqy5hh"
+
+[node name="Conveyor" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+texture = ExtResource("2_cmclu")
+
+[node name="Sprites" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_1w8dt")
+animation = &"anim1_2"
+autoplay = "anim1_1"
+frame_progress = 0.7054265

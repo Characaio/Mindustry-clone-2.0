@@ -1,0 +1,700 @@
+[gd_scene load_steps=33 format=3 uid="uid://beacv3gttw0v0"]
+
+[ext_resource type="Script" uid="uid://bhytk11to4h65" path="res://src/Ui/hud.gd" id="1_d4yu0"]
+[ext_resource type="Theme" uid="uid://ce8mq4lt1vc26" path="res://src/Ui/TemaPrincipal.tres" id="2_8hvrr"]
+[ext_resource type="Shader" uid="uid://d28ths70oxjt5" path="res://src/Ui/Hud.gdshader" id="2_n10im"]
+[ext_resource type="Shader" uid="uid://cipp8k7pc8d3h" path="res://src/Ui/BrilhoDoMenuDoNucleo.gdshader" id="3_k8cvl"]
+[ext_resource type="Script" uid="uid://tmqrxm46huxe" path="res://src/Ui/polygon_2d.gd" id="3_u6ohr"]
+[ext_resource type="FontFile" uid="uid://dybjdki1i37pi" path="res://Assets Mindustry/Fontes/font.ttf" id="4_6quqj"]
+[ext_resource type="Script" uid="uid://du6fghimi1xls" path="res://src/Ui/menun_do_nucleo.gd" id="4_ugy02"]
+[ext_resource type="Texture2D" uid="uid://lfx6eqykk3ty" path="res://Assets Mindustry/Times/team-derelict.png" id="5_5e3vm"]
+[ext_resource type="PackedScene" uid="uid://cj1cf12avm8qt" path="res://src/Ui/h_box_container.tscn" id="6_d5g6c"]
+[ext_resource type="Script" uid="uid://csnpxd6ywuf3" path="res://src/Ui/MenuDeMateriais.gd" id="6_vawt1"]
+[ext_resource type="Shader" uid="uid://dpjc7k5ki0twv" path="res://src/Ui/MenuDoNucleoFade.gdshader" id="8_30gl3"]
+[ext_resource type="Shader" uid="uid://k1ywyymh670d" path="res://src/Ui/testebordas.gdshader" id="12_dacgn"]
+[ext_resource type="Texture2D" uid="uid://cchlejx6kllk2" path="res://Assets Mindustry/useful shit/core.png" id="13_wtlfw"]
+[ext_resource type="Texture2D" uid="uid://bb27kwqt8qbna" path="res://Assets Mindustry/useful shit/drill.png" id="14_2dqyk"]
+[ext_resource type="Texture2D" uid="uid://c1yf7a062u0xj" path="res://Assets Mindustry/useful shit/conveyor.png" id="15_qn1a1"]
+[ext_resource type="Texture2D" uid="uid://b8a238y60chpa" path="res://Assets Mindustry/useful shit/Turret/duo/duo-preview.png" id="16_b7so2"]
+[ext_resource type="Texture2D" uid="uid://nuo507x5k4ut" path="res://Assets Mindustry/useful shit/Icons/terrain.png" id="16_f2tvb"]
+[ext_resource type="Script" uid="uid://dvtpbrj4b8k1t" path="res://src/Ui/MenuDeSeleção.gd" id="17_2dqyk"]
+[ext_resource type="Texture2D" uid="uid://c1vef7v2yjk23" path="res://icon.svg" id="17_qn1a1"]
+[ext_resource type="Texture2D" uid="uid://cpkcyv6a8segl" path="res://Assets Mindustry/useful shit/Icons/turret.png" id="20_b7so2"]
+[ext_resource type="Texture2D" uid="uid://c87edbrjiqowh" path="res://Assets Mindustry/Captura de tela 2026-01-22 003611.png" id="21_n0vmr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k8cvl"]
+shader = ExtResource("3_k8cvl")
+
+[sub_resource type="Texture2DRD" id="Texture2DRD_d4yu0"]
+
+[sub_resource type="Texture2DRD" id="Texture2DRD_n10im"]
+
+[sub_resource type="Texture2DRD" id="Texture2DRD_u6ohr"]
+
+[sub_resource type="Texture2DRD" id="Texture2DRD_6quqj"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ugy02"]
+shader = ExtResource("8_30gl3")
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_d5g6c"]
+size = Vector2(402, 176)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_duxrv"]
+size = Vector2(340, 17)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_n10im"]
+shader = ExtResource("2_n10im")
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_n10im"]
+size = Vector2(21, 58)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hfkyt"]
+shader = ExtResource("12_dacgn")
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_d4yu0")
+
+[node name="Menu Do Nucleo" type="FoldableContainer" parent="."]
+unique_name_in_owner = true
+modulate = Color(1, 0, 0, 1)
+material = SubResource("ShaderMaterial_k8cvl")
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -202.0
+offset_top = -2.0
+offset_right = 198.0
+offset_bottom = 198.0
+grow_horizontal = 2
+theme = ExtResource("2_8hvrr")
+theme_override_icons/expanded_arrow = SubResource("Texture2DRD_d4yu0")
+theme_override_icons/expanded_arrow_mirrored = SubResource("Texture2DRD_n10im")
+theme_override_icons/folded_arrow = SubResource("Texture2DRD_u6ohr")
+theme_override_icons/folded_arrow_mirrored = SubResource("Texture2DRD_6quqj")
+title = "Core"
+title_alignment = 1
+script = ExtResource("4_ugy02")
+
+[node name="Armazenamento Do Nucleo" type="Label" parent="Menu Do Nucleo"]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(0.77788156, 0.77788156, 0.7778816, 1)
+layout_mode = 2
+text = "Sem Nucleo"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="BoxContainer" type="BoxContainer" parent="Menu Do Nucleo"]
+layout_mode = 2
+alignment = 1
+
+[node name="Yahul" type="Polygon2D" parent="Menu Do Nucleo"]
+visible = false
+z_index = 2
+material = SubResource("ShaderMaterial_ugy02")
+position = Vector2(-374.1293, 0)
+scale = Vector2(0.99502486, 1)
+texture = SubResource("PlaceholderTexture2D_d5g6c")
+texture_offset = Vector2(-376, -23)
+polygon = PackedVector2Array(375.99994, 23, 777.99994, 23, 778, 173, 776.99493, 183, 774.9849, 188, 771.9699, 192, 767.94995, 196, 761.9199, 199, 752.87494, 200, 402, 200, 394, 199, 389, 197, 384.03998, 194, 380.02, 189, 377.005, 183, 376, 176)
+
+[node name="MenuDosMateriais" type="BoxContainer" parent="Menu Do Nucleo"]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+script = ExtResource("6_vawt1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Menu Do Nucleo/MenuDosMateriais"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HSeparator2" type="HSeparator" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer" instance=ExtResource("6_d5g6c")]
+layout_mode = 2
+
+[node name="HBoxContainer2" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer" instance=ExtResource("6_d5g6c")]
+layout_mode = 2
+Camada = 1
+
+[node name="HBoxContainer3" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer" instance=ExtResource("6_d5g6c")]
+layout_mode = 2
+Camada = 2
+
+[node name="HBoxContainer4" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer" instance=ExtResource("6_d5g6c")]
+layout_mode = 2
+Camada = 3
+
+[node name="HSeparator" type="HSeparator" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_8hvrr")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer"]
+layout_mode = 2
+value = 100.0
+stretch_margin_top = 20
+stretch_margin_right = 20
+stretch_margin_bottom = 20
+texture_progress = SubResource("PlaceholderTexture2D_duxrv")
+texture_progress_offset = Vector2(5, 4)
+tint_under = Color(1, 0.9113099, 0.9494547, 1)
+
+[node name="Polygon2D" type="Polygon2D" parent="Menu Do Nucleo/MenuDosMateriais/VBoxContainer/TextureProgressBar"]
+color = Color(0, 0, 0, 0.23529412)
+polygon = PackedVector2Array(0, 25, 350, 25, 350, 0, 0, 0, 0, 25)
+uv = PackedVector2Array(0, 25, 350, 25, 350, 0, 0, 0)
+
+[node name="MenuDeTime" type="PanelContainer" parent="."]
+offset_right = 247.0
+offset_bottom = 160.0
+theme = ExtResource("2_8hvrr")
+
+[node name="Polygon2D" type="Polygon2D" parent="MenuDeTime"]
+material = SubResource("ShaderMaterial_n10im")
+position = Vector2(20.000004, -31)
+scale = Vector2(1.305, 1.305)
+texture = SubResource("PlaceholderTexture2D_n10im")
+texture_scale = Vector2(0.725, 0.725)
+polygon = PackedVector2Array(130, 50, 101, 85, 101, 95, 130, 130, 130, 110, 114, 95, 114, 85, 130, 70)
+uv = PackedVector2Array(28.968433, -0.05601561, -0.031567544, 34.943985, -0.031567544, 44.943985, 28.968433, 79.94399, 28.968433, 59.94398, 12.968432, 44.943985, 12.968432, 34.943985, 28.968433, 19.943983)
+script = ExtResource("3_u6ohr")
+
+[node name="CoisaDeTime" type="Label" parent="MenuDeTime"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("4_6quqj")
+text = "Crux"
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="MenuDeTime"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("4_6quqj")
+text = "Mudar De Time"
+
+[node name="Icone Do Time" type="Sprite2D" parent="MenuDeTime"]
+position = Vector2(28, 28)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("5_5e3vm")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.5
+offset_top = -93.5
+offset_right = 78.5
+offset_bottom = 93.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+draw_focus_border = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer7"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer7"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer7"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer8" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer8"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer8"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer8"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer9" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer9"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer9"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer9"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer10" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer10"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer10"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer10"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer11" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer11"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer11"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer11"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer12" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer12"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer12"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer12"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer13" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer13"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer13"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer13"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer14" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer14"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer14"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer14"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer15" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer15"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer15"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer15"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer16" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer16"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer16"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer16"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer17" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer17"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer17"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer17"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer18" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer18"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer18"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer18"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer19" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer19"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer19"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer19"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer20" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer20"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer20"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer20"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="HBoxContainer21" type="HBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer21"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer21"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer/HBoxContainer21"]
+layout_mode = 2
+text = "oioioi"
+
+[node name="MenuDeSeleção" type="PanelContainer" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -235.0
+offset_top = -221.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("2_8hvrr")
+script = ExtResource("17_2dqyk")
+
+[node name="BoxContainer" type="BoxContainer" parent="MenuDeSeleção"]
+layout_mode = 2
+theme = ExtResource("2_8hvrr")
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuDeSeleção/BoxContainer"]
+material = SubResource("ShaderMaterial_hfkyt")
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.4
+alignment = 1
+
+[node name="ItemList" type="ItemList" parent="MenuDeSeleção/BoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.8
+theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 0)
+theme_override_colors/font_hovered_color = Color(0.95, 0.95, 0.95, 0)
+theme_override_colors/font_hovered_selected_color = Color(1, 1, 1, 0)
+theme_override_colors/font_selected_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_font_sizes/font_size = 1
+item_count = 5
+max_columns = 4
+same_column_width = true
+fixed_column_width = 32
+icon_mode = 0
+fixed_icon_size = Vector2i(32, 32)
+item_0/text = "Core"
+item_0/icon = ExtResource("13_wtlfw")
+item_1/text = "Drill"
+item_1/icon = ExtResource("14_2dqyk")
+item_2/text = "Conveyor"
+item_2/icon = ExtResource("15_qn1a1")
+item_3/text = "Duo"
+item_3/icon = ExtResource("16_b7so2")
+item_4/icon = ExtResource("17_qn1a1")
+
+[node name="MarginContainer" type="MarginContainer" parent="MenuDeSeleção/BoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MenuDeSeleção/BoxContainer/VBoxContainer/MarginContainer"]
+texture_filter = 1
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="MenuDeSeleção/BoxContainer/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("16_f2tvb")
+
+[node name="TextureRect2" type="TextureRect" parent="MenuDeSeleção/BoxContainer/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("16_f2tvb")
+
+[node name="TextureRect3" type="TextureRect" parent="MenuDeSeleção/BoxContainer/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("16_f2tvb")
+
+[node name="TextureRect4" type="TextureRect" parent="MenuDeSeleção/BoxContainer/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("16_f2tvb")
+
+[node name="TextureRect5" type="TextureRect" parent="MenuDeSeleção/BoxContainer/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 5
+texture = ExtResource("16_f2tvb")
+
+[node name="MarginContainer" type="MarginContainer" parent="MenuDeSeleção/BoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.2
+theme = ExtResource("2_8hvrr")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MenuDeSeleção/BoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 7
+texture = ExtResource("20_b7so2")
+stretch_mode = 5
+
+[node name="CapturaDeTela20260122003611" type="Sprite2D" parent="MenuDeSeleção/BoxContainer/MarginContainer/HBoxContainer"]
+position = Vector2(299, 68)
+texture = ExtResource("21_n0vmr")
+
+[connection signal="folding_changed" from="Menu Do Nucleo" to="Menu Do Nucleo" method="_on_folding_changed"]
+[connection signal="resized" from="Menu Do Nucleo/MenuDosMateriais/VBoxContainer" to="Menu Do Nucleo/MenuDosMateriais" method="_on_v_box_container_resized"]
+[connection signal="pressed" from="MenuDeTime/Button" to="." method="_on_button_pressed"]
+[connection signal="item_selected" from="MenuDeSeleção/BoxContainer/VBoxContainer/ItemList" to="MenuDeSeleção" method="_on_item_list_item_selected"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://vhwjrq5mpln8"
+path="res://.godot/imported/Menu.ogg.ogg-a3eb9be069304f5317f0f5724c9bda9c.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets Mindustry/musicas/Menu.ogg.ogg"
+dest_files=["res://.godot/imported/Menu.ogg.ogg-a3eb9be069304f5317f0f5724c9bda9c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

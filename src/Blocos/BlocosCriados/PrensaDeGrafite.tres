@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DefiniçãoDeBloco" load_steps=3 format=3 uid="uid://cahhcqbdaxlhl"]
+
+[ext_resource type="Script" uid="uid://3j0g2tlcynsr" path="res://src/Blocos/DefiniçãoDeBloco.gd" id="1_3ckd8"]
+[ext_resource type="PackedScene" uid="uid://cd7if6pd83uwk" path="res://src/Blocos/Fabricas/PrensaDeGrafite.tscn" id="1_13ul5"]
+
+[resource]
+script = ExtResource("1_3ckd8")
+Nome = "PrensaDeGrafite"
+Cena = ExtResource("1_13ul5")
+metadata/_custom_type_script = "uid://3j0g2tlcynsr"

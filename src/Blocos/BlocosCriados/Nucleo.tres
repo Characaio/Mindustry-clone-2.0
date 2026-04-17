@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DefiniçãoDeBloco" load_steps=3 format=3 uid="uid://t0ldlfe784qp"]
+
+[ext_resource type="PackedScene" uid="uid://clg5wb8iuejv4" path="res://src/Blocos/Nucleos/Nucleo Basico/Nucleo Basico.tscn" id="1_ki7yn"]
+[ext_resource type="Script" uid="uid://3j0g2tlcynsr" path="res://src/Blocos/DefiniçãoDeBloco.gd" id="1_mhxjv"]
+
+[resource]
+script = ExtResource("1_mhxjv")
+Nome = "Nucleo"
+Cena = ExtResource("1_ki7yn")
+metadata/_custom_type_script = "uid://3j0g2tlcynsr"

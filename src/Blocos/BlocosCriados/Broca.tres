@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DefiniçãoDeBloco" load_steps=3 format=3 uid="uid://bjgyspbf5476x"]
+
+[ext_resource type="Script" uid="uid://3j0g2tlcynsr" path="res://src/Blocos/DefiniçãoDeBloco.gd" id="1_eayj1"]
+[ext_resource type="PackedScene" uid="uid://djqdeu4y1ip8f" path="res://src/Blocos/Brocas/Broca Mecanica.tscn" id="1_xdd3k"]
+
+[resource]
+script = ExtResource("1_eayj1")
+Nome = "Broca"
+Cena = ExtResource("1_xdd3k")
+metadata/_custom_type_script = "uid://3j0g2tlcynsr"

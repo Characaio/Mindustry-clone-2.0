@@ -1,0 +1,107 @@
+[gd_scene load_steps=12 format=3 uid="uid://cdt01pevdafta"]
+
+[ext_resource type="Script" uid="uid://meux8su6fuew" path="res://src/Unidades/Player/Player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://dt33alhhlo1p1" path="res://Assets Mindustry/useful shit/player.png" id="3_i3pqv"]
+[ext_resource type="Shader" uid="uid://c04fd4t0ipekb" path="res://src/Blocos/Nucleos/Nucleo Basico/TeamColorHandler.gdshader" id="3_s3yl3"]
+[ext_resource type="Texture2D" uid="uid://c34x1bxjqgn0c" path="res://Assets Mindustry/useful shit/Units/Player/alpha-cell.png" id="3_sweqy"]
+[ext_resource type="Texture2D" uid="uid://b7rep1sjyj4m7" path="res://Assets Mindustry/useful shit/Units/Player/alpha.png" id="4_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://nqkv45r2sy84" path="res://Assets Mindustry/useful shit/Units/Player/small-basic-weapon.png" id="5_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://djqxsdyws82or" path="res://Assets Mindustry/useful shit/Units/Player/Alpha.webp" id="6_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://481whhwshwhy" path="res://Assets Mindustry/useful shit/Turret/duo/bullet.png" id="7_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://fw34q6siplfk" path="res://Assets Mindustry/circle-shadow.png" id="9_srvg4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l6pdb"]
+size = Vector2(41, 44)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_srvg4"]
+shader = ExtResource("3_s3yl3")
+
+[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("SpriteCelula", "ArmaDireita", "ArmaEsquerda")]
+z_index = 10
+texture_filter = 1
+collision_mask = 4
+script = ExtResource("1_onrkg")
+SpriteCelula = NodePath("Sprite/AlphaCell")
+ArmaDireita = NodePath("Sprite/Weapons/RightGun")
+ArmaEsquerda = NodePath("Sprite/Weapons/LeftGun")
+metadata/_custom_type_script = "uid://meux8su6fuew"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(3.5, 0)
+shape = SubResource("RectangleShape2D_l6pdb")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+drag_left_margin = 0.25
+drag_top_margin = 0.3
+drag_right_margin = 0.25
+drag_bottom_margin = 0.3
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="Player" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(120, 32)
+texture = ExtResource("3_i3pqv")
+
+[node name="Sprite" type="Node2D" parent="."]
+texture_filter = 1
+position = Vector2(6, 0)
+rotation = 1.5707964
+
+[node name="AlphaCell" type="Sprite2D" parent="Sprite"]
+z_index = 1
+material = SubResource("ShaderMaterial_srvg4")
+texture = ExtResource("3_sweqy")
+
+[node name="Alpha" type="Sprite2D" parent="Sprite"]
+texture = ExtResource("4_2hs0m")
+
+[node name="AlphaOutline" type="Sprite2D" parent="Sprite"]
+z_index = -1
+texture = ExtResource("6_2hs0m")
+
+[node name="Weapons" type="Node2D" parent="Sprite"]
+
+[node name="LeftGun" type="Sprite2D" parent="Sprite/Weapons"]
+z_index = 2
+position = Vector2(11, -4)
+texture = ExtResource("5_1jxqw")
+
+[node name="RightGun" type="Sprite2D" parent="Sprite/Weapons"]
+z_index = 2
+position = Vector2(-11, -4)
+texture = ExtResource("5_1jxqw")
+flip_h = true
+
+[node name="LeftGunMarker" type="Marker2D" parent="Sprite/Weapons"]
+position = Vector2(12, -10.000001)
+
+[node name="RightGunMarker" type="Marker2D" parent="Sprite/Weapons"]
+position = Vector2(-12, -9.999999)
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+visible = false
+position = Vector2(16.000002, -12.000002)
+target_position = Vector2(50, 0)
+
+[node name="RayCast2D2" type="RayCast2D" parent="."]
+visible = false
+position = Vector2(16.000002, 12.000002)
+target_position = Vector2(50, 0)
+
+[node name="Bullet" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(5, 3.8146973e-06)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_1jxqw")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+visible = false
+shadow_enabled = true
+shadow_color = Color(0.97197634, 0.35867232, 0.7872497, 0)
+texture = ExtResource("9_srvg4")
+texture_scale = 5.0

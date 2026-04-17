@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://csnadtm8hi8nv"]
+
+[ext_resource type="Script" uid="uid://cfimxsdpxeljg" path="res://src/planeta.gd" id="1_cmtbw"]
+[ext_resource type="Shader" uid="uid://binjmtxpbsf7f" path="res://PlanetaTeste.gdshader" id="2_3nwjr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7mmn3"]
+render_priority = 0
+shader = ExtResource("2_3nwjr")
+
+[sub_resource type="SphereMesh" id="SphereMesh_a5w8f"]
+material = SubResource("ShaderMaterial_7mmn3")
+radius = 1.0
+height = 2.0
+rings = 20
+
+[node name="Node3D" type="Node3D" node_paths=PackedStringArray("camera")]
+top_level = true
+script = ExtResource("1_cmtbw")
+camera = NodePath("Camera3D")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.82739437, 0.56162125, 0, -0.56162125, 0.82739437, 0, 1.858694, 2.5246549)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Camera3D"]
+light_energy = 4.938
+shadow_enabled = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_a5w8f")

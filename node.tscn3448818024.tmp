@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3 uid="uid://bdvuwf0fvy7on"]
+
+[ext_resource type="Script" uid="uid://dps33bkgfe8sl" path="res://Scripts/Componentes/Gerais/mapaManager.gd" id="1_sy5k4"]
+[ext_resource type="Texture2D" uid="uid://c6p5fjcb5jbvn" path="res://Assets Mindustry/bacakground or beauty shit/spritesheet.png" id="2_e2u21"]
+[ext_resource type="Script" uid="uid://4mglw6xnk07g" path="res://estruturas.gd" id="4_e2u21"]
+[ext_resource type="Script" uid="uid://k1nlr38q0l2j" path="res://EstruturaGhost.gd" id="5_bss38"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bss38"]
+texture = ExtResource("2_e2u21")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_e2u21"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_bss38")
+
+[node name="Node" type="Node"]
+
+[node name="MapaManager" type="Node2D" parent="."]
+script = ExtResource("1_sy5k4")
+
+[node name="MapaAtual" type="Node2D" parent="MapaManager"]
+
+[node name="BackgroundLayer" type="TileMapLayer" parent="MapaManager"]
+unique_name_in_owner = true
+tile_set = SubResource("TileSet_e2u21")
+
+[node name="ManagerDeEstruturas" type="Node2D" parent="MapaManager"]
+unique_name_in_owner = true
+script = ExtResource("4_e2u21")
+metadata/_custom_type_script = "uid://4mglw6xnk07g"
+
+[node name="EstruturaGhost" type="Node2D" parent="MapaManager/ManagerDeEstruturas"]
+script = ExtResource("5_bss38")
+metadata/_custom_type_script = "uid://k1nlr38q0l2j"
+
+[node name="Camera2D" type="Camera2D" parent="."]

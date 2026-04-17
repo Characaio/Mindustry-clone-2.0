@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DefiniçãoDeBloco" load_steps=3 format=3 uid="uid://bupmbtnwxf6ga"]
+
+[ext_resource type="PackedScene" uid="uid://blcdt4eowt4yw" path="res://src/Blocos/Torretas/Duo/duo.tscn" id="1_fx6nf"]
+[ext_resource type="Script" uid="uid://3j0g2tlcynsr" path="res://src/Blocos/DefiniçãoDeBloco.gd" id="1_hjxa6"]
+
+[resource]
+script = ExtResource("1_hjxa6")
+Nome = "Duo"
+Cena = ExtResource("1_fx6nf")
+metadata/_custom_type_script = "uid://3j0g2tlcynsr"

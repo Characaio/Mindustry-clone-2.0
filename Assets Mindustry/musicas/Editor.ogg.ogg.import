@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://du8vmthoapvto"
+path="res://.godot/imported/Editor.ogg.ogg-9852d551244f8aa82b6531595f3d0400.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets Mindustry/musicas/Editor.ogg.ogg"
+dest_files=["res://.godot/imported/Editor.ogg.ogg-9852d551244f8aa82b6531595f3d0400.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

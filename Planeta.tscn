@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://4r84vpmo87y2"]
+
+[node name="Node3D" type="Node3D"]
+top_level = true
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="."]

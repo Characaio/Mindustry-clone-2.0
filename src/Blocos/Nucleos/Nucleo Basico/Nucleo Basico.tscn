@@ -1,0 +1,46 @@
+[gd_scene load_steps=8 format=3 uid="uid://clg5wb8iuejv4"]
+
+[ext_resource type="Script" uid="uid://b4xesrrfxj3gh" path="res://src/Blocos/Nucleos/Nucleo Basico/Nucleo Basico.gd" id="1_aprsj"]
+[ext_resource type="Texture2D" uid="uid://dlh6riafc3mih" path="res://Assets Mindustry/useful shit/Nucleos/shard/core-shard.png" id="2_fo0xd"]
+[ext_resource type="Texture2D" uid="uid://d465v3soh0ji" path="res://Assets Mindustry/useful shit/Nucleos/shard/core-shard-team.png" id="3_csev3"]
+[ext_resource type="Shader" uid="uid://c04fd4t0ipekb" path="res://src/Blocos/Nucleos/Nucleo Basico/TeamColorHandler.gdshader" id="3_om74w"]
+[ext_resource type="Texture2D" uid="uid://cchlejx6kllk2" path="res://Assets Mindustry/useful shit/core.png" id="5_vpkcy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6hjnj"]
+size = Vector2(96, 96)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vpkcy"]
+shader = ExtResource("3_om74w")
+
+[node name="BasicCore" type="Node2D" node_paths=PackedStringArray("HighlightDoTime", "ColisãoPropria", "PreviewDoBloco")]
+texture_filter = 1
+script = ExtResource("1_aprsj")
+HighlightDoTime = NodePath("CoreShardTeam")
+"ColisãoPropria" = NodePath("Colisão")
+PreviewDoBloco = NodePath("Core")
+metadata/_custom_type_script = "uid://b4xesrrfxj3gh"
+
+[node name="Colisão" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Colisão"]
+position = Vector2(16, 16)
+shape = SubResource("RectangleShape2D_6hjnj")
+
+[node name="CoreShard" type="Sprite2D" parent="."]
+position = Vector2(16, 16)
+texture = ExtResource("2_fo0xd")
+
+[node name="CoreShardTeam" type="Sprite2D" parent="."]
+texture_filter = 1
+material = SubResource("ShaderMaterial_vpkcy")
+instance_shader_parameters/CorBase = Color(0.47397572, 0.47397572, 0.47397572, 1)
+instance_shader_parameters/CorHighlight = Color(1, 1, 1, 1)
+position = Vector2(16, 16)
+texture = ExtResource("3_csev3")
+
+[node name="Core" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(16, 16)
+texture = ExtResource("5_vpkcy")
